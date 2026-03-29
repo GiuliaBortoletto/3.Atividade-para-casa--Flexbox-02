@@ -36,23 +36,66 @@ h1 {
 /* Insira o código abaixo */
 
 .container1 {
-    
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
 }
 
 .container2 {
-    
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
 }
 
 .container3 {
-   
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
 }
 
 .container4 {
-    
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
 }
 .container5 {
-    
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
 }
-.container-6 {
-    
+.container6 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.container-exercicioB {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.boxA {
+    background-color: #63b1bc;
+    order: 4;
+}
+
+.boxB {
+    background-color: #1f2a44;
+    order: 3;
+}
+
+.boxC {
+    background-color: #ed145b;
+    order: 2;
+}
+
+.boxD {
+    background-color: #efb661;
+    order: 1;
+}
+
+.container-desafio {
+    display: flex;
+    flex-direction: row;
 }
